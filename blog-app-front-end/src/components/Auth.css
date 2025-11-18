@@ -1,0 +1,68 @@
+/* Gradient background matching HomeCarousel */
+.auth-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #74ebd5 0%, #ACB6E5 100%);
+  display: flex;
+  flex-direction: column;
+}
+
+/* Center the card */
+.auth-container {
+  flex: 1;
+}
+
+/* Glassmorphism card style */
+.auth-card {
+  width: 400px;
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+  padding: 30px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.auth-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.3);
+}
+
+/* Primary buttons: improved readability */
+.btn-primary {
+  background: #007bff; /* bright blue */
+  border: none;
+  color: #ffffff;       /* white text */
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background: #0056b3; /* darker blue on hover */
+  transform: translateY(-2px);
+}
+
+/* Secondary buttons */
+.btn-outline-light {
+  color: #ffffff;
+  border-color: #ffffff;
+  background: rgba(0, 0, 0, 0.2); /* subtle dark tint */
+}
+
+.btn-outline-light:hover {
+  background: rgba(0, 0, 0, 0.35);
+  color: #ffffff;
+}
+
+/* Input focus effect */
+.form-control:focus {
+  border-color: #007bff;
+  box-shadow: 0 0 10px rgba(0,123,255,0.5);
+  background: rgba(255,255,255,0.25);
+  color: #000;
+}
+
+/* Labels */
+.form-label {
+  font-weight: 500;
+  color: #fff;
+}

@@ -1,0 +1,94 @@
+/* Container for posts */
+.posts-container {
+  max-width: 900px;
+  margin: 2rem auto;
+  padding: 1rem;
+  background: linear-gradient(135deg, #e0f7fa 0%, #fff9c4 100%);
+  border-radius: 20px;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+}
+
+/* Individual post card */
+.post-card {
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.post-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 40px rgba(0,0,0,0.2);
+}
+
+/* Post image */
+.post-card img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+/* Buttons */
+.btn-like {
+  background: #74ebd5;
+  border: none;
+  color: #000;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn-like:hover {
+  background: #60d8c7;
+  transform: translateY(-2px);
+}
+
+.btn-delete {
+  background: #ff6b6b;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-delete:hover {
+  background: #e55a5a;
+  transform: translateY(-2px);
+}
+
+.btn-comment {
+  background: #4db6ac;
+  border: none;
+  color: #fff;
+  font-weight: 600;
+}
+
+.btn-comment:hover {
+  background: #399187;
+  transform: translateY(-2px);
+}
+
+/* Comment input */
+.comment-input {
+  width: 100%;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  border-radius: 10px;
+  border: 1px solid #ccc;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.comment-input:focus {
+  border-color: #74ebd5;
+  box-shadow: 0 0 10px rgba(116,235,213,0.5);
+  outline: none;
+}
+
+/* Comment list */
+.comments-list {
+  list-style-type: none;
+  padding-left: 0;
+  margin-top: 0.5rem;
+}
+
+.comments-list li {
+  padding: 0.25rem 0;
+  border-bottom: 1px solid rgba(0,0,0,0.05);
+}
